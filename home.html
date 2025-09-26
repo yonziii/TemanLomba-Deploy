@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Symbols" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Symbols+Rounded" rel="stylesheet" />
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,0" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="logo">
+                <h1><span class="teman">Teman</span><span class="lomba">Lomba</span></h1>
+            </div>
+        </div>
+        <div class="header-middle">
+            <div class="search-bar">
+                <span class="material-symbols-rounded">search</span>
+                <input type="text" placeholder="Search">
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="header-icons">
+                <span class="material-symbols-rounded">notifications</span>
+                <img src="./asset/yonzi.png" alt="Profile Picture" class="header-profile">
+            </div>
+        </div>
+    </header>
+    <nav class="sidebar">
+        <a href="profile.html" class="profile">
+            <div class="profile-header">
+                <img src="./asset/yonzi.png" alt="Profile Picture">
+                <div class="profile-info">
+                    <h3>John Doe</h3>
+                    <p>@johndoe21</p>
+                </div>
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="number">3</span>
+                    <span class="label">Teams</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number">10</span>
+                    <span class="label">Invites</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number">2</span>
+                    <span class="label">Post</span>
+                </div>
+            </div>
+        </a>
+
+        <ul class="menu-items">
+            <li class="menu-item active">
+                <a href="home.html">
+                    <span class="material-symbols-rounded">home</span>
+                    <span class="text nav-text">Home</span>
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="competition.html">
+                    <span class="material-symbols-rounded">social_leaderboard</span>
+                    <span class="text nav-text">Competitions</span>
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="message.html">
+                    <span class="material-symbols-rounded">maps_ugc</span>
+                    <span class="text nav-text">Messages</span>
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="people.html">
+                    <span class="material-symbols-rounded">group</span>
+                    <span class="text nav-text">People</span>
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="settings.html">
+                    <span class="material-symbols-rounded">settings</span>
+                    <span class="text nav-text">Settings</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="last-visited">
+            <h4>Last Visited</h4>
+            <ul class="visited-items">
+                <li class="visited-item">
+                    <div class="purple-square"></div>
+                    <span>SDIC Competition</span>
+                </li>
+                <li class="visited-item">
+                    <div class="blue-square"></div>
+                    <span>Sambat Coding</span>
+                </li>
+                <li class="visited-item">
+                    <div class="green-square"></div>
+                    <span>Speech Competition</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="content">
+        <div class="post-container">
+            <div class="create-post">
+                <div class="create-post-header">
+                    <img src="./asset/yonzi.png" alt="Profile Picture">
+                    <button class="create-post-input">
+                        <span>Share something...</span>
+                    </button>
+                    <button class="emoji-btn">
+                        <span class="material-symbols-rounded">sentiment_satisfied</span>
+                    </button>
+                </div>
+                <div class="create-post-actions">
+                    <button class="post-action-btn">
+                        <span class="material-symbols-rounded">image</span>
+                        Image
+                    </button>
+                    <button class="post-action-btn">
+                        <span class="material-symbols-rounded">videocam</span>
+                        Video
+                    </button>
+                    <button class="post-action-btn">
+                        <span class="material-symbols-rounded">poll</span>
+                        Feed
+                    </button>
+                    <div class="post-privacy">
+                        <button class="privacy-btn">
+                            <span class="material-symbols-rounded" id="privacy-icon">public</span>
+                            <span id="privacy-text">Public</span>
+                            <span class="material-symbols-rounded">expand_more</span>
+                        </button>
+                        <div class="privacy-dropdown">
+                            <div class="dropdown-item" data-value="public">
+                                <span class="material-symbols-rounded">public</span>
+                                <div class="dropdown-text">
+                                    <span>Public</span>
+                                    <p>Anyone can see this post</p>
+                                </div>
+                            </div>
+                            <div class="dropdown-item" data-value="friends">
+                                <span class="material-symbols-rounded">group</span>
+                                <div class="dropdown-text">
+                                    <span>Friends</span>
+                                    <p>Only friends can see this post</p>
+                                </div>
+                            </div>
+                            <div class="dropdown-item" data-value="private">
+                                <span class="material-symbols-rounded">lock</span>
+                                <div class="dropdown-text">
+                                    <span>Private</span>
+                                    <p>Only you can see this post</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class = "feed">
+            </div>
+        </div>
+        <div class="right-sidebar">
+            <div class="calendar">
+                <div class="calendar-header">
+                    <h3>March 2025</h3>
+                    <div class="calendar-nav">
+                        <button class="prev-month">&lt;</button>
+                        <button class="next-month">&gt;</button>
+                    </div>
+                </div>
+                <div class="calendar-grid">
+                    <div class="calendar-days">
+                        <span>Sun</span>
+                        <span>Mon</span>
+                        <span>Tue</span>
+                        <span>Wed</span>
+                        <span>Thu</span>
+                        <span>Fri</span>
+                        <span>Sat</span>
+                    </div>
+                    <div class="calendar-dates"></div>
+                </div>
+            </div>
+
+            <div class="today-events">
+                <h3>Today</h3>
+                <div class="event">
+                    <h4>UX, UI, and Design Thinking</h4>
+                    <p>10 March - 13 March 2025</p>
+                    <p class="event-desc">UI/UX meeting Taylor, Niki and Olivia on cafetaria</p>
+                </div>
+            </div>
+            <div class="upcoming-events">
+                <div class="section-header">
+                    <h3>Upcoming Events</h3>
+                    <a href="#" class="see-all">See All</a>
+                </div>
+                <div class="event">
+                    <h4>Database development</h4>
+                    <p>20 March - 20 March 2025</p>
+                    <p class="event-desc">Learn how to build database on this app</p>
+                </div>
+                <div class="event">
+                    <h4>Database Architecture</h4>
+                    <p>May 2025</p>
+                    <p class="event-desc">Build database on the app</p>
+                </div>
+            </div>
+
+            <div class="teams-section">
+                <h3>Teams</h3>
+                <div class="teams-grid">
+                    <div class="team">
+                        <div class="team-avatars">
+                            <img src="./asset/yonzi.png" alt="Team member">
+                        </div>
+                        <span>Team 1</span>
+                    </div>
+                    <div class="team">
+                        <div class="team-avatars">
+                            <img src="./asset/via.png" alt="Team member">
+                        </div>
+                        <span>Team 2</span>
+                    </div>
+                    <div class="team">
+                        <div class="team-avatars">
+                            <img src="./asset/firly.png" alt="Team member">
+                        </div>
+                        <span>Team 3</span>
+                    </div>
+                    <!-- Add more teams as needed -->
+                </div>
+                <div class="sidebar-footer">
+                    <div class="footer-links">
+                        <a href="#">About</a>
+                        <span>.</span>
+                        <a href="#">Help</a>
+                        <span>.</span>
+                        <a href="#">Careers</a>
+                        <span>.</span>
+                        <a href="#">Privacy</a>
+                        <span>.</span>
+                        <a href="#">Terms</a>
+                        <span>.</span>
+                        <a href="#">Advertising</a>
+                    </div>
+                    <div class="footer-copy">
+                        ©2025 TemanLomba
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="create-post-modal">
+        <div class="modal-content">
+            <input type="file" id="image-input" accept="image/*" multiple style="display: none;">
+            <input type="file" id="video-input" accept="video/*" style="display: none;">
+            <input type="file" id="document-input" accept=".pdf,.doc,.docx" style="display: none;">
+            <div class="modal-header">
+                <div class="modal-title">
+                    <img src="./asset/yonzi.png" alt="Profile Picture">
+                    <h3>John Doe</h3>
+                </div>
+                <button class="close-modal">
+                    <span class="material-symbols-rounded">close</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <textarea placeholder="What you want to share?"></textarea>
+                <div class="file-preview" id="file-preview"></div>
+                <div class="modal-actions">
+                    <div class="modal-buttons">
+                        <button class="action-btn" data-tooltip="Add Image" id="image-btn">
+                            <span class="material-symbols-rounded">image</span>
+                        </button>
+                        <button class="action-btn" data-tooltip="Add Video" id="video-btn">
+                            <span class="material-symbols-rounded">videocam</span>
+                        </button>
+                        <button class="action-btn" data-tooltip="Create Poll" id="poll-btn">
+                            <span class="material-symbols-rounded">poll</span>
+                        </button>
+                        <button class="action-btn" data-tooltip="Add Document" id="document-btn">
+                            <span class="material-symbols-rounded">description</span>
+                        </button>
+                    </div>
+                    <div class="modal-post">
+                        <button class="action-btn" data-tooltip="Schedule Post">
+                            <span class="material-symbols-rounded">schedule</span>
+                        </button>
+                        <button class="post-btn">Posting</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.7.0/mammoth.browser.min.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Symbols" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Symbols+Rounded" rel="stylesheet" />
+    <link rel="stylesheet" href="competition.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,0" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="logo">
+                <h1><span class="teman">Teman</span><span class="lomba">Lomba</span></h1>
+            </div>
+        </div>
+        <div class="header-middle">
+            <div class="search-bar">
+                <span class="material-symbols-rounded">search</span>
+                <input type="text" placeholder="Search">
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="header-icons">
+                <span class="material-symbols-rounded">notifications</span>
+                <img src="./asset/yonzi.png" alt="Profile Picture" class="header-profile">
+            </div>
+        </div>
+    </header>
+    <nav class="sidebar">
+        <a href="profile.html" class="profile">
+            <div class="profile-header">
+                <img src="./asset/yonzi.png" alt="Profile Picture">
+                <div class="profile-info">
+                    <h3>John Doe</h3>
+                    <p>@johndoe21</p>
+                </div>
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="number">3</span>
+                    <span class="label">Teams</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number">10</span>
+                    <span class="label">Invites</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number">2</span>
+                    <span class="label">Post</span>
+                </div>
+            </div>
+        </a>
+
+        <ul class="menu-items">
+            <li class="menu-item">
+                <a href="home.html">
+                    <span class="material-symbols-rounded">home</span>
+                    <span class="text nav-text">Home</span>
+                </a>
+            </li>
+            <li class="menu-item active">
+                <a href="competition.html">
+                    <span class="material-symbols-rounded">social_leaderboard</span>
+                    <span class="text nav-text">Competitions</span>
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="message.html">
+                    <span class="material-symbols-rounded">maps_ugc</span>
+                    <span class="text nav-text">Messages</span>
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="people.html">
+                    <span class="material-symbols-rounded">group</span>
+                    <span class="text nav-text">People</span>
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="settings.html">
+                    <span class="material-symbols-rounded">settings</span>
+                    <span class="text nav-text">Settings</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="last-visited">
+            <h4>Last Visited</h4>
+            <ul class="visited-items">
+                <li class="visited-item">
+                    <div class="purple-square"></div>
+                    <span>SDIC Competition</span>
+                </li>
+                <li class="visited-item">
+                    <div class="blue-square"></div>
+                    <span>Sambat Coding</span>
+                </li>
+                <li class="visited-item">
+                    <div class="green-square"></div>
+                    <span>Speech Competition</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="content">
+        <div class="create-post">
+            <div class="create-post-header">
+                <img src="./asset/yonzi.png" alt="Profile Picture">
+                <button class="create-post-input" onclick="location.href='upload-lomba.html'">
+                    <span>Upload new competition</span>
+                </button>
+            </div>
+        </div>
+        <h2>Competitions</h2>
+        <div class="filters">
+            <span class="filter-label">Filter By:</span>
+            <div class="filter-dropdown" data-filter-type="prize">
+                <span>Prize</span>
+                <span class="material-symbols-rounded">expand_more</span>
+                <div class="dropdown-options">
+                    <span data-value="all">All</span>
+                    <span data-value="cash">Cash Prize</span>
+                    <span data-value="non-cash">Non-Cash Prize</span>
+                </div>
+            </div>
+            <div class="filter-dropdown" data-filter-type="type">
+                <span>Type</span>
+                <span class="material-symbols-rounded">expand_more</span>
+                <div class="dropdown-options">
+                    <span data-value="all">All</span>
+                    <span data-value="hackathon">Hackathon</span>
+                    <span data-value="web-development">Web Development</span>
+                    <span data-value="app-development">App Development</span>
+                    <span data-value="ai">Artificial Intelligence</span>
+                    <span data-value="competitive-programming">Competitive Programming</span>
+                    <span data-value="business-case">Business Case</span>
+                    <span data-value="innovation">Innovation</span>
+                </div>
+            </div>
+            <div class="filter-dropdown" data-filter-type="member">
+                <span>Member</span>
+                <span class="material-symbols-rounded">expand_more</span>
+                <div class="dropdown-options">
+                    <span data-value="all">Member</span>
+                    <span data-value="individual">Individual</span>
+                    <span data-value="team">Team</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="competition-list">
+            <!-- <div class="competition-card-main" data-prize="non-cash" data-type="hackathon web-development app-development ai" data-member="team">
+                <div class="card-header-main">
+                    <img src="./asset/detil.png" alt="SDIC Logo"> <div class="card-info-main">
+                        <h3>Software Developer International Competition</h3>
+                        <p class="date-main"><img src="./asset/hourglass.png" alt="">08 March 2025 - 12 April 2025</p>
+                        <p class="description-main">Global competition for software developers to showcase their skills in designing, building, and optimizing technology-based solutions. The competition covers various categories, including web development, mobile and app development, artificial intelligence and hackaton. <a href="#">See More</a></p>
+                        <p class="created-by-main">Created by <a href="#">SSD Club</a></p>
+                        <div class="tags-main">
+                            <span class="tag-main">Hackathon</span>
+                            <span class="tag-main">Web Development</span>
+                            <span class="tag-main">App Development</span>
+                            <span class="tag-main">Artificial Intelligence</span>
+                        </div>
+                    </div>
+                    <div class="card-actions-main">
+                        <span class="material-symbols-rounded">bookmark</span>
+                        <span class="material-symbols-rounded">more</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="competition-card-main" data-prize="non-cash" data-type="competitive-programming" data-member="team">
+                <div class="card-header-main">
+                    <img src="./asset/similar.png" alt="ICPC Logo"> <div class="card-info-main">
+                        <h3>2025 ICPC Asia Jakarta Regional Contest</h3>
+                        <p class="date-main"><img src="./asset/hourglass.png" alt="">08 March 2025 - 12 April 2025</p>
+                        <p class="description-main">Prestigious competitive programming competition that brings together top university teams from across the region to solve complex algorithmic problems under time constraints. As part of the International Collegiate ... <a href="#">See more
+                        </a></p>
+                        <p class="created-by-main">Created by <a href="#">ICPC Indonesia Teams</a></p>
+                        <div class="tags-main">
+                            <span class="tag-main grey-bg">icpc.foundation</span>
+                            <span class="tag-main">Competitive Programming</span>
+                        </div>
+                    </div>
+                    <div class="card-actions-main">
+                        <span class="material-symbols-rounded">bookmark</span>
+                        <span class="material-symbols-rounded">more</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="competition-card-main" data-prize="cash" data-type="business-case innovation" data-member="team">
+                <div class="card-header-main">
+                    <img src="./asset/similar2.png" alt="ABCC Logo"> <div class="card-info-main">
+                        <h3>2025 Asian Business Case Competition</h3>
+                        <p class="date-main"><img src="./asset/hourglass.png" alt="">08 March 2025 - 12 April 2025</p>
+                        <p class="description-main">Annual business case competition for university students across Asia, focusing on strategic thinking, problem-solving, and presentation skills... <a href="#">See More</a></p>
+                        <p class="created-by-main">Created by <a href="#">ABCC Singapore</a></p>
+                        <div class="tags-main">
+                            <span class="tag-main">Business Case</span>
+                            <span class="tag-main">Innovation</span>
+                        </div>
+                    </div>
+                    <div class="card-actions-main">
+                        <span class="material-symbols-rounded">bookmark</span>
+                        <span class="material-symbols-rounded">more</span>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </div>
+    <script src="competition.js"></script>
+</body>
+</html>
